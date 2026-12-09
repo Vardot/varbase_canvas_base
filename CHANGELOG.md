@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+### Changed
+- Require Drupal Canvas 1.14 or later, and Canvas Override 1.0.6 or later, the first release that works on Canvas 1.14 ([#3621597](https://git.drupalcode.org/project/varbase_canvas_base/-/work_items/3621597)).
 
 ## [1.0.2] - 2026-11-25
 ### Changed
