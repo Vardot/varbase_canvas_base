@@ -3,7 +3,9 @@
 # Varbase Canvas Base
 [![pipeline status](https://git.drupalcode.org/project/varbase_canvas_base/badges/1.0.x/pipeline.svg)](https://git.drupalcode.org/project/varbase_canvas_base/-/pipelines)
 [![Varbase Canvas Base](https://img.shields.io/badge/Varbase%20Canvas%20Base-1.0.x--dev-0d6efc?labelColor=001d38&style=flat-square)](https://git.drupalcode.org/project/varbase_canvas_base/-/pipelines?ref=1.0.x)
-[![Automated Functional Testing](https://git.drupalcode.org/project/varbase_project/badges/11.0.x/pipeline.svg)](https://git.drupalcode.org/project/varbase_project/-/pipelines)
+[![Automated Functional Testing](https://git.drupalcode.org/project/varbase_project/badges/11.1.x/pipeline.svg)](https://git.drupalcode.org/project/varbase_project/-/pipelines)
+
+> **1.1.x is the Drupal 12 line** (`1.1.x-dev`, no release yet). It supports Drupal 12 only. Drupal 11 sites update to 1.0.x first, upgrade to Drupal 12, then move to 1.1.x.
 
 A foundational recipe for Drupal Canvas in Varbase. It owns the Drupal Canvas
 module installs, and nothing else.
